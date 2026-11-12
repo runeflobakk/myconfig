@@ -22,6 +22,7 @@
     show = diff-so-fancy | less -RXF --tabs=4
 [push]
     default = simple
+	useForceIfIncludes = true
 [fetch]
     prune = true
 [alias]
@@ -33,6 +34,7 @@
 	ll = log --pretty=\"%C(blue)%h %C(yellow)%G? %C(white)%s %C(auto)%d %C(green)[%ai (%ar)] %C(yellow)(%an)%C(reset)\" --graph --decorate --author-date-order
 	su = submodule update --recursive
 	bn = rev-parse --abbrev-ref HEAD
+	fpush = push --force-with-lease
 [color "diff-highlight"]
 	oldNormal = red bold
 	oldHighlight = red bold 52
