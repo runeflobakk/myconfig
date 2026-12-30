@@ -1,0 +1,117 @@
+# FORMULAS
+# ---------------------------------
+
+# Base
+brew "zsh-completions"
+brew "bash"
+brew "coreutils"
+
+# Utils
+brew "wget"
+brew "tree"
+brew "bat"
+brew "witr"
+brew "entr"
+brew "fzf"
+brew "pastel"
+
+# Archives
+brew "unar"
+brew "p7zip"
+
+# Containers, Docker, etc
+brew "qemu"
+brew "colima"
+brew "dive"
+brew "docker"
+brew "docker-buildx"
+brew "docker-compose"
+
+# Audio
+brew "rubberband"
+brew "fluid-synth"
+
+# Video
+brew "ffmpeg-full", link: true
+brew "yt-dlp"
+
+# Image
+brew "gifski"
+brew "imagemagick-full", link: true
+
+# Documents
+brew "typst"
+brew "pandoc"
+brew "qpdf"
+brew "poppler"
+
+# Development
+brew "git"
+brew "gh"
+brew "diff-so-fancy"
+brew "cloc"
+brew "jenv"
+brew "jq"
+brew "maven"
+brew "rust"
+
+# Security
+brew "openssl@3"
+brew "gnupg"
+brew "pinentry-mac"
+brew "pwgen"
+
+# MacOS utils
+brew "utiluti"
+
+
+
+# CASKS
+# ---------------------------------
+
+# Base
+cask "iterm2"
+cask "keepingyouawake"
+cask "sublime-text"
+
+# Remote storage
+cask "google-drive"
+cask "cyberduck"
+
+# Leisure
+cask "openemu"
+
+# Fonts
+cask "font-agave-nerd-font"
+cask "font-iosevka-charon-mono"  # https://github.com/jul-sh/iosevka-charon
+cask "font-datatype"             # https://franktisellano.github.io/datatype/
+
+# Browsing
+cask "google-chrome"
+cask "firefox"
+
+# Messaging
+cask "signal"
+
+# Media
+cask "spotify"
+cask "aural"
+cask "stolendata-mpv"
+cask "loopback"
+cask "audacity"
+
+# Development
+cask "graalvm-jdk"
+cask "temurin"
+cask "temurin@25"
+cask "temurin@21"
+cask "temurin@17"
+cask "temurin@11"
+cask "zulu@8"
+cask "keystore-explorer"
+cask "bruno"
+cask "intellij-idea-ce"
+cask "vscodium"
+
+# Utils
+cask "qlmarkdown"
